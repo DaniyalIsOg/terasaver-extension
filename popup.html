@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TeraSaver — Terabox Video Downloader</title>
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <img src="icons/icon48.png" alt="TeraSaver logo" class="logo">
+    <div>
+      <h1>TeraSaver</h1>
+      <p class="tagline">Terabox Video &amp; File Downloader — free, no account needed</p>
+    </div>
+  </header>
+
+  <main>
+    <label for="linkInput">Paste a Terabox link</label>
+    <div class="input-row">
+      <input id="linkInput" type="url" placeholder="https://terabox.com/s/..." autocomplete="off" spellcheck="false">
+      <button id="pasteBtn" title="Paste from clipboard" type="button">Paste</button>
+    </div>
+    <p id="error" class="error" hidden></p>
+    <div class="btn-row">
+      <button id="downloadBtn" class="primary" type="button">⬇ Download</button>
+      <button id="copyBtn" type="button">Copy link</button>
+    </div>
+    <p class="hint">Supported: terabox.com, terabox.app, 1024terabox.com, teraboxshare.com, teraboxlink.com, terafileshare.com, terasharefile.com, terasharelink.com</p>
+
+    <h2>Free tools on TeraSaver</h2>
+    <div class="tools" id="tools"></div>
+
+    <h2>Recent links <button id="clearHistory" class="link-btn" type="button">Clear</button></h2>
+    <ul id="history" class="history"></ul>
+    <p id="noHistory" class="muted">No recent links yet.</p>
+  </main>
+
+  <footer>
+    <p>Powered by <a href="https://terasaver.net/" target="_blank" rel="noopener">TeraSaver — https://terasaver.net</a></p>
+    <p>More free tools at <a href="https://terasaver.net/" target="_blank" rel="noopener">terasaver.net</a> · <a href="https://terasaver.net/blog/" target="_blank" rel="noopener">Blog</a> · <a href="https://terasaver.net/about/" target="_blank" rel="noopener">About</a></p>
+    <p class="muted small">Privacy: this extension collects no data. A link is only sent to terasaver.net when you click Download or a tool.</p>
+  </footer>
+  <script src="popup.js"></script>
+</body>
+</html>

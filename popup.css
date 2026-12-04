@@ -1,0 +1,33 @@
+* { box-sizing: border-box; }
+body { width: 360px; margin: 0; font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif; color: #12212b; background: #fff; font-size: 14px; }
+header { display: flex; gap: 10px; align-items: center; padding: 14px 14px 10px; background: #0f766e; color: #fff; }
+.logo { width: 48px; height: 48px; border-radius: 10px; }
+h1 { margin: 0; font-size: 20px; }
+.tagline { margin: 2px 0 0; font-size: 12px; opacity: .9; }
+main { padding: 12px 14px; }
+label { font-weight: 600; display: block; margin-bottom: 6px; }
+.input-row { display: flex; gap: 6px; }
+input { flex: 1; min-width: 0; padding: 9px 10px; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 13px; }
+input:focus { outline: 2px solid #0f766e; outline-offset: 1px; }
+button { cursor: pointer; border: 1px solid #cbd5e1; background: #f1f5f9; border-radius: 8px; padding: 9px 12px; font-size: 13px; }
+button:hover { background: #e2e8f0; }
+.btn-row { display: flex; gap: 8px; margin-top: 10px; }
+.primary { flex: 1; background: #0f766e; color: #fff; border-color: #0f766e; font-weight: 700; font-size: 15px; }
+.primary:hover { background: #0d5c56; }
+.error { color: #b91c1c; font-size: 12px; margin: 6px 0 0; }
+.hint { font-size: 11px; color: #64748b; margin: 8px 0 0; line-height: 1.4; }
+h2 { font-size: 14px; margin: 16px 0 8px; border-top: 1px solid #e2e8f0; padding-top: 12px; }
+.tools { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.tools a { display: block; padding: 8px 10px; background: #f0fdfa; border: 1px solid #99f6e4; border-radius: 8px; color: #0f766e; text-decoration: none; font-size: 12.5px; font-weight: 600; }
+.tools a:hover { background: #ccfbf1; }
+.tools a.full { grid-column: 1 / -1; }
+.history { list-style: none; margin: 0; padding: 0; }
+.history li { display: flex; gap: 6px; align-items: center; padding: 6px 0; border-bottom: 1px solid #f1f5f9; font-size: 12px; }
+.history li span { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.history li button { padding: 4px 8px; font-size: 11px; }
+.link-btn { background: none; border: none; color: #0f766e; font-size: 12px; padding: 0; text-decoration: underline; }
+.muted { color: #64748b; }
+.small { font-size: 11px; }
+footer { padding: 12px 14px 14px; background: #f8fafc; border-top: 1px solid #e2e8f0; font-size: 12px; }
+footer p { margin: 4px 0; }
+footer a { color: #0f766e; font-weight: 600; }
